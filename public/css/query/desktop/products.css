@@ -6,25 +6,39 @@
   align-items: center;
 
   .products__sub {
-    background-color: aqua;
-    width: 70%;
+    background-color: red;
+    width: 80%;
     height: inherit;
     display: flex;
     flex-flow: row wrap;
     column-gap: 10px;
-    .products__sub__child{
-        display: flex;
-        justify-content: center;
-            background-color: red ;
-        img{
-            width: 40% ;
-            
-        }
-        p{
-            max-width: 400px;
-            overflow: hidden;
-        }
-    }
+    row-gap: 10px;
+    .products__sub__child {
+      box-sizing: border-box;
+      width: calc(50% - 5px);
+      padding: 30px;
+      background-color: aqua;
+      display: block;
+      
 
+      h1 {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      img {
+        display: block;
+        margin: 0 auto;
+        width: 40%;
+        margin-bottom: 10px;
+      }
+      p {
+        display: block;
+        margin: 0 auto;
+        text-align: center;
+        max-width: 400px;
+
+        overflow: hidden;
+      }
+    }
   }
 }
