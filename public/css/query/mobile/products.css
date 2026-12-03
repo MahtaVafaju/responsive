@@ -1,0 +1,46 @@
+.products {
+  width: 100%;
+  display: block;
+  background-color: #2b2b2b;
+
+  .products__center {
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    .product__center__details {
+      padding: 30px;
+      background-color: gray;
+      box-sizing: border-box;
+      display: block;
+      margin: 0 auto;
+      width: 100%;
+      
+      h1 {
+        text-align: center;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: whitesmoke;
+        margin-bottom: 10px;
+        font-size: 17px;
+        text-transform: capitalize;;
+      }
+      img {
+        display: block;
+        width: 100%;
+        margin: 0 auto;
+        margin-bottom: 10px;
+                border-radius: 12px;
+      }
+      p {
+        display: block;
+        text-align: center;
+        margin: 0 auto;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: whitesmoke;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-size: 13px;
+      }
+    }
+  }
+}
