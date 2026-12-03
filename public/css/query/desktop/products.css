@@ -1,0 +1,30 @@
+.products {
+  width: 100%;
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .products__sub {
+    background-color: aqua;
+    width: 70%;
+    height: inherit;
+    display: flex;
+    flex-flow: row wrap;
+    column-gap: 10px;
+    .products__sub__child{
+        display: flex;
+        justify-content: center;
+            background-color: red ;
+        img{
+            width: 40% ;
+            
+        }
+        p{
+            max-width: 400px;
+            overflow: hidden;
+        }
+    }
+
+  }
+}
